@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Carlos 👋
 
-<!--
-**Vizzzen/Vizzzen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ICT Engineer from **Aguascalientes, Mexico** 🇲🇽
 
-Here are some ideas to get you started:
+I spent almost a decade taking care of servers at an automotive plant,
+keeping everything up, backed up and monitored. That's where I found what
+I enjoy most: **automating repetitive work and turning data into something
+useful**. Now I'm getting serious about programming with Python again,
+and this is where I keep what I learn and build.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 What I'm up to
+
+- Learning Python in depth: automation, scripting and data analysis
+- Building small projects based on real infrastructure problems
+- [Something personal: e.g., a course you're taking or a goal for 2027]
+
+### 🛠️ What I work with
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### ⚡ Fun facts
+
+- [E.g., Football fan / gamer / music lover…]
+- [E.g., The first thing I ever automated with Python was…]
+
+### 📫 Let's talk
+
+I'm open to roles in IT infrastructure, data or IT support
+(on-site, hybrid or remote).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-eduardo-vicencio-romo-0ab453303)
