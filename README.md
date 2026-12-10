@@ -28,6 +28,10 @@ and this is where I keep what I learn and build.
 - [E.g., Football fan / gamer / music lover…]
 - [E.g., The first thing I ever automated with Python was…]
 
+### :zap: Recent Activity
+<!--RECENT_ACTIVITY:start-->
+<!--RECENT_ACTIVITY:end-->
+
 ### 📫 Let's talk
 
 I'm open to roles in IT infrastructure, data or IT support
