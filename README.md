@@ -30,6 +30,11 @@ and this is where I keep what I learn and build.
 
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
+1. ⬆️ Pushed undefined commit(s) to [Vizzzen/Vizzzen.github.io](https://github.com/Vizzzen/Vizzzen.github.io)<br>
+2. ⬆️ Pushed undefined commit(s) to [Vizzzen/Vizzzen](https://github.com/Vizzzen/Vizzzen)<br>
+3. ⬆️ Pushed undefined commit(s) to [Vizzzen/Vizzzen.github.io](https://github.com/Vizzzen/Vizzzen.github.io)<br>
+4. ⭐ Starred [platzi/git-github](https://github.com/platzi/git-github)<br>
+5. 🔱 Forked [Vizzzen/git-github](https://github.com/Vizzzen/git-github) from [platzi/git-github](https://github.com/platzi/git-github)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### 📫 Let's talk
