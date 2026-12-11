@@ -30,11 +30,11 @@ and this is where I keep what I learn and build.
 
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [Vizzzen/Vizzzen.github.io](https://github.com/Vizzzen/Vizzzen.github.io)<br>
-2. ⬆️ Pushed undefined commit(s) to [Vizzzen/Vizzzen](https://github.com/Vizzzen/Vizzzen)<br>
-3. ⬆️ Pushed undefined commit(s) to [Vizzzen/Vizzzen.github.io](https://github.com/Vizzzen/Vizzzen.github.io)<br>
-4. ⭐ Starred [platzi/git-github](https://github.com/platzi/git-github)<br>
-5. 🔱 Forked [Vizzzen/git-github](https://github.com/Vizzzen/git-github) from [platzi/git-github](https://github.com/platzi/git-github)<br>
+1. ⬆️ Pushed undefined commit(s) to [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
+2. ✌️ Released [v0.1.0](https://github.com/Vizzzen/tercerRepo/releases/tag/v0.1.0) in [Vizzzen/tercerRepo](https://github.com/Vizzzen/tercerRepo)<br>
+3. 💪 Opened PR [#2](undefined) in [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
+4. ✔️ Closed issue [#1](https://github.com/Vizzzen/miCuartoRepo/issues/1) in [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
+5. ❗️ Opened issue [#1](https://github.com/Vizzzen/miCuartoRepo/issues/1) in [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### 📫 Let's talk
