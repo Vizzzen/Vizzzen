@@ -30,11 +30,11 @@ and this is where I keep what I learn and build.
 
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
-2. ⬆️ Pushed undefined commit(s) to [Vizzzen/tercerRepo](https://github.com/Vizzzen/tercerRepo)<br>
-3. ⬆️ Pushed undefined commit(s) to [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
-4. ✌️ Released [v0.1.0](https://github.com/Vizzzen/tercerRepo/releases/tag/v0.1.0) in [Vizzzen/tercerRepo](https://github.com/Vizzzen/tercerRepo)<br>
-5. 💪 Opened PR [#2](undefined) in [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
+1. ⭐ Starred [localsend/localsend](https://github.com/localsend/localsend)<br>
+2. ⬆️ Pushed undefined commit(s) to [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
+3. ⬆️ Pushed undefined commit(s) to [Vizzzen/tercerRepo](https://github.com/Vizzzen/tercerRepo)<br>
+4. ⬆️ Pushed undefined commit(s) to [Vizzzen/miCuartoRepo](https://github.com/Vizzzen/miCuartoRepo)<br>
+5. ✌️ Released [v0.1.0](https://github.com/Vizzzen/tercerRepo/releases/tag/v0.1.0) in [Vizzzen/tercerRepo](https://github.com/Vizzzen/tercerRepo)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### 📫 Let's talk
